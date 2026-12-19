@@ -8,7 +8,7 @@
 
 **A private, local-first money dashboard for income, spending, subscriptions, and savings goals.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Ledgerly-0F766E?style=for-the-badge)](https://ritsukasu.github.io/ledgerly/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Ledgerly-0F766E?style=for-the-badge)](https://ritsukasu.github.io/Ledgerly/)
 
 [![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev)
