@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="docs/brand/ledgerly-app-icon.svg" width="72" height="72" alt="Ledgerly logo" />
-
-# Ledgerly
+<h1>
+  <img src="docs/brand/ledgerly-app-icon.svg" width="72" height="72" alt="Ledgerly logo" />
+  <br />
+  Ledgerly
+</h1>
 
 **A private, local-first money dashboard for income, spending, subscriptions, and savings goals.**
 
